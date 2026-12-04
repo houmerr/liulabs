@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0A0E17" />
+    </linearGradient>
+    <linearGradient id="solidEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="45%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="champagneGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3F4F6" />
+      <stop offset="45%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#9A7B38" />
+    </linearGradient>
+  </defs>
+
+  <rect x="3" y="3" width="122" height="122" rx="26" fill="url(#bgGrad)" stroke="#10B981" stroke-opacity="0.45" stroke-width="2.5" />
+
+  <g transform="translate(6, 4)">
+    <path d="M 28 91 C 40 85, 76 85, 88 91 L 93 99 C 90 107, 26 107, 23 99 Z" fill="url(#solidEmerald)" opacity="0.4" />
+    <path d="M 32 84 C 45 79, 71 79, 84 84" fill="none" stroke="url(#champagneGold)" stroke-width="2.5" stroke-linecap="round" opacity="0.9" />
+    <path d="M 49 26 L 49 46 L 19 95 C 14 103, 21 113, 32 113 L 84 113 C 95 113, 102 103, 97 95 L 67 46 L 67 26" fill="none" stroke="url(#solidEmerald)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 38 24 C 38 19, 78 19, 78 24 C 78 27, 38 27, 38 24 Z" fill="url(#champagneGold)" />
+    <circle cx="58" cy="12" r="3.4" fill="#D4AF37" />
+    <circle cx="47" cy="17" r="2.5" fill="#34D399" opacity="0.9" />
+    <circle cx="67" cy="8" r="2.1" fill="#D4AF37" opacity="0.85" />
+  </g>
+</svg>
